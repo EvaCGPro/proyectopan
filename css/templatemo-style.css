@@ -1046,4 +1046,53 @@ https://templatemo.com/tm-516-known
       height: inherit;
     }
   }
-  
+
+  /*---------------------------------------
+     EFECTO DIBUJO/SKETCH PARA RECETAS
+  -----------------------------------------*/
+  .sketch-effect {
+    filter: grayscale(100%) contrast(1.5) brightness(1.1);
+    border: 3px solid #333;
+    border-radius: 8px;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+  }
+
+  .sketch-effect:hover {
+    filter: grayscale(50%) contrast(1.2) brightness(1.05);
+    transform: scale(1.02);
+  }
+
+  .receta-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 10px;
+  }
+
+  .receta-gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+
+  .receta-title {
+    color: #8B4513;
+    border-bottom: 2px dashed #D2691E;
+    padding-bottom: 10px;
+  }
+
+  @media (max-width: 768px) {
+    .receta-gallery {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .receta-gallery {
+      grid-template-columns: 1fr;
+    }
+  }
